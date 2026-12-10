@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grammar Condition — practice grammar across languages and CEFR levels.">
+  <title>GRAMMAR CONDITION</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Animated Nature Background (active when Nature theme is selected) -->
+  <div class="nature-bg" id="nature-bg" aria-hidden="true">
+    <div class="nature-sun"></div>
+    <div class="nature-glow"></div>
+    <div class="nature-firefly f1"></div>
+    <div class="nature-firefly f2"></div>
+    <div class="nature-firefly f3"></div>
+    <div class="nature-firefly f4"></div>
+    <div class="nature-firefly f5"></div>
+    <svg class="nature-hills" viewBox="0 0 1440 220" preserveAspectRatio="none">
+      <path class="hill-back" d="M0,140 C320,60 640,190 960,110 C1180,55 1340,100 1440,85 L1440,220 L0,220 Z"></path>
+      <path class="hill-front" d="M0,170 C280,210 560,115 880,155 C1150,190 1320,130 1440,145 L1440,220 L0,220 Z"></path>
+    </svg>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Grammar Condition home"><span class="brand-mark">G</span> GRAMMAR <span>CONDITION</span></a>
+    <div class="topbar-right">
+      <span class="top-note" data-ui="topNote">LEARN · PRACTICE · MASTER</span>
+      <div class="settings-wrap">
+        <button type="button" class="settings-btn" id="btn-settings" aria-expanded="false" aria-controls="settings-popover">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          <span data-ui="settingsBtn">Settings</span>
+        </button>
+        <div class="settings-popover" id="settings-popover" hidden>
+          <div class="settings-title" data-ui="settingsTitle">SETTINGS</div>
+          <label class="settings-field" for="site-lang-select">
+            <span data-ui="siteLangLabel">SITE LANGUAGE</span>
+            <select id="site-lang-select">
+              <option value="English">English</option>
+              <option value="Bulgarian">Български (Bulgarian)</option>
+              <option value="French">Français (French)</option>
+              <option value="Spanish">Español (Spanish)</option>
+              <option value="Russian">Русский (Russian)</option>
+            </select>
+          </label>
+          <div class="settings-field">
+            <span data-ui="themeLabel">THEME / BACKGROUND</span>
+            <div class="theme-options" role="group" aria-label="Theme selection">
+              <button type="button" class="theme-choice active" data-theme="cosmos" id="theme-btn-cosmos">
+                <span class="theme-swatch swatch-cosmos"></span>
+                <span data-ui="themeCosmos">Cosmos</span>
+              </button>
+              <button type="button" class="theme-choice" data-theme="nature" id="theme-btn-nature">
+                <span class="theme-swatch swatch-nature"></span>
+                <span data-ui="themeNature">Nature</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="home-screen" class="screen active">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" data-ui="heroEyebrow">YOUR LANGUAGE JOURNEY STARTS HERE</p>
+          <h1 data-ui-html="heroTitle">Grammar is the<br><span>key to every language.</span></h1>
+          <p class="lead" data-ui="heroLead">Build confidence one question at a time. Practise grammar, understand the rules and track your progress across languages and CEFR levels.</p>
+          <button class="primary-btn" id="btn-play-now"><span class="btn-label" data-ui="playNow">PLAY NOW</span> <span>→</span></button>
+          <div class="hero-points">
+            <div><strong>5</strong><small data-ui="statLangs">languages available</small></div>
+            <div><strong>6</strong><small data-ui="statLevels">CEFR levels</small></div>
+            <div><strong>25</strong><small data-ui="statQuestions">questions per test</small></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="language-tile tile-one">Aa</div>
+          <div class="language-tile tile-two">文</div>
+          <div class="language-tile tile-three">Бб</div>
+          <div class="language-tile tile-four">¿?</div>
+          <div class="hero-card">
+            <span class="card-kicker">GRAMMAR CONDITION</span>
+            <div class="hero-card-title" data-ui-html="cardTitle">Think.<br>Choose.<br><em>Improve.</em></div>
+            <div class="mini-progress"><i></i></div>
+            <small data-ui="cardCaption">Every answer moves you forward.</small>
+          </div>
+        </div>
+      </div>
+      <div class="feature-strip">
+        <article><span>01</span><h3 data-ui="feat1Title">Choose a language</h3><p data-ui="feat1Desc">Pick the language whose grammar you want to practise.</p></article>
+        <article><span>02</span><h3 data-ui="feat2Title">Select your level</h3><p data-ui="feat2Desc">Start from A1 or challenge yourself up to C2.</p></article>
+        <article><span>03</span><h3 data-ui="feat3Title">Learn from answers</h3><p data-ui="feat3Desc">Read explanations after each question and review your result.</p></article>
+      </div>
+    </section>
+
+    <section id="setup-screen" class="screen" hidden>
+      <button class="back-link" id="btn-back-home" data-ui="backHome">← Home</button>
+      <div class="section-heading">
+        <p class="eyebrow" data-ui="setupEyebrow">SET UP YOUR SESSION</p>
+        <h2 data-ui="setupTitle">Choose your challenge.</h2>
+        <p data-ui="setupDesc">Choose the language you want to practise, the language for explanations, and your level.</p>
+      </div>
+      <div class="setup-card">
+        <div class="field-grid">
+          <label for="question-lang"><span data-ui="grammarLangLabel">GRAMMAR LANGUAGE</span>
+            <select id="question-lang"></select>
+          </label>
+          <label for="explanation-lang"><span data-ui="explanationLangLabel">EXPLANATION LANGUAGE</span>
+            <select id="explanation-lang"></select>
+          </label>
+        </div>
+        <div class="level-heading"><h3 data-ui="chooseDifficulty">Choose difficulty</h3><span data-ui="cefrStandard">CEFR STANDARD</span></div>
+        <div class="level-grid" id="difficulty-grid">
+          <button class="level-btn selected" data-level="A1"><b>A1</b><small data-ui="lvlA1">Beginner</small></button>
+          <button class="level-btn" data-level="A2"><b>A2</b><small data-ui="lvlA2">Elementary</small></button>
+          <button class="level-btn" data-level="B1"><b>B1</b><small data-ui="lvlB1">Intermediate</small></button>
+          <button class="level-btn" data-level="B2"><b>B2</b><small data-ui="lvlB2">Upper intermediate</small></button>
+          <button class="level-btn" data-level="C1"><b>C1</b><small data-ui="lvlC1">Advanced</small></button>
+          <button class="level-btn" data-level="C2"><b>C2</b><small data-ui="lvlC2">Proficiency</small></button>
+        </div>
+        <div id="database-status" class="status" role="status" aria-live="polite"></div>
+        <button class="primary-btn start-btn" id="btn-start-quiz" disabled><span class="btn-label" data-ui="startQuiz">START QUIZ</span> <span>→</span></button>
+      </div>
+    </section>
+
+    <section id="game-screen" class="screen" hidden>
+      <div class="quiz-top"><button class="back-link" id="btn-quit" data-ui="exitQuiz">← Exit quiz</button><span id="quiz-meta"></span></div>
+      <div class="quiz-card">
+        <div class="quiz-progress-row"><span id="question-counter">Question 1 / 25</span><span id="progress-percentage">0%</span></div>
+        <div class="progress-track"><div id="progress-fill"></div></div>
+        <p class="eyebrow" id="question-level">A1 · GRAMMAR PRACTICE</p>
+        <h2 id="question-text"></h2>
+        <div id="answer-options" class="answer-options"></div>
+        <div id="feedback" class="feedback" hidden></div>
+        <div class="quiz-actions"><button class="primary-btn" id="btn-next" disabled>NEXT QUESTION <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section id="results-screen" class="screen" hidden>
+      <div class="results-card">
+        <p class="eyebrow" data-ui="sessionComplete">SESSION COMPLETE</p><h2 data-ui="resultsTitle">Your progress matters.</h2>
+        <div class="score-circle"><strong id="final-score">0/25</strong><small>correct</small></div>
+        <p id="result-message"></p>
+        <div id="review-list" class="review-list"></div>
+        <div class="result-actions"><button class="secondary-btn" id="btn-results-home" data-ui="homeBtn">HOME</button><button class="primary-btn" id="btn-retry"><span class="btn-label" data-ui="tryAgain">TRY AGAIN</span> <span>↻</span></button></div>
+      </div>
+    </section>
+  </main>
+  <footer>GRAMMAR CONDITION <span>·</span> <span class="footer-tagline" data-ui="footerTagline">Learn a little. Improve every day.</span></footer>
+</body>
+</html>
